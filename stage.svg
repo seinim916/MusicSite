@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#10121c"/>
+  <g opacity="0.35">
+    <polygon points="120,0 30,320 300,320" fill="#ff2d4a"/>
+    <polygon points="400,0 260,320 540,320" fill="#ffffff" opacity="0.5"/>
+    <polygon points="680,0 500,320 770,320" fill="#2d9cff"/>
+  </g>
+  <rect y="0" width="800" height="18" fill="#2a2e3a"/>
+  <g fill="#ddd"><circle cx="120" cy="18" r="12"/><circle cx="400" cy="18" r="12"/><circle cx="680" cy="18" r="12"/></g>
+  <rect x="60" y="290" width="680" height="30" fill="#2a2e3a"/>
+  <g fill="#1d202a" stroke="#555" stroke-width="3">
+    <rect x="80" y="210" width="80" height="80"/><rect x="640" y="210" width="80" height="80"/>
+    <circle cx="120" cy="250" r="26"/><circle cx="680" cy="250" r="26"/>
+  </g>
+  <g fill="#000">
+    <circle cx="40" cy="370" r="28"/><circle cx="110" cy="350" r="24"/><circle cx="180" cy="375" r="30"/>
+    <circle cx="255" cy="355" r="25"/><circle cx="330" cy="372" r="29"/><circle cx="400" cy="352" r="24"/>
+    <circle cx="470" cy="374" r="30"/><circle cx="545" cy="353" r="25"/><circle cx="620" cy="372" r="28"/>
+    <circle cx="690" cy="350" r="24"/><circle cx="760" cy="372" r="29"/>
+    <rect y="370" width="800" height="30"/>
+  </g>
+  <g stroke="#000" stroke-width="10" stroke-linecap="round">
+    <path d="M95 370 L75 305 M200 372 L222 310 M345 370 L325 300 M487 370 L512 305 M635 370 L615 312 M705 360 L730 300"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <rect width="800" height="400" fill="#181b28"/>
+  <path d="M110 200 C100 110 190 80 245 140 C280 170 310 160 350 135 C375 150 345 175 345 200 C345 225 385 245 360 270 C320 245 285 235 250 265 C190 325 100 290 110 200 Z" fill="#d7263d"/>
+  <rect x="300" y="183" width="340" height="34" fill="#a9713f"/>
+  <g stroke="#ddd" stroke-width="2">
+    <path d="M340 183 V217 M380 183 V217 M420 183 V217 M460 183 V217 M500 183 V217 M540 183 V217 M580 183 V217 M620 183 V217"/>
+  </g>
+  <path d="M640 183 L725 165 Q745 200 715 222 L640 217 Z" fill="#d7263d"/>
+  <g fill="#ccc"><circle cx="662" cy="168" r="7"/><circle cx="686" cy="163" r="7"/><circle cx="710" cy="158" r="7"/><circle cx="662" cy="231" r="7"/><circle cx="686" cy="233" r="7"/><circle cx="710" cy="235" r="7"/></g>
+  <g fill="#111"><rect x="200" y="170" width="20" height="60"/><rect x="255" y="170" width="20" height="60"/></g>
+  <rect x="145" y="175" width="14" height="50" fill="#ccc"/>
+  <g stroke="#f4f4f4" stroke-width="1.5"><path d="M152 188 H690 M152 193 H690 M152 198 H690 M152 203 H690 M152 208 H690 M152 213 H690"/></g>
+  <g fill="#eee"><circle cx="190" cy="255" r="9"/><circle cx="220" cy="262" r="9"/></g>
+</svg>
